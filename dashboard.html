@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<script>
+
+function showTime(){
+
+var now=new Date();
+
+alert(now);
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand">Dashboard</a>
+
+<a href="index.html" class="btn btn-light">Home</a>
+<a href="courses.html" class="btn btn-light">Courses</a>
+<a href="feedback.html" class="btn btn-light">Feedback</a>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<div class="card p-4">
+
+<h3 id="welcome"></h3>
+
+<button class="btn btn-primary" onclick="showTime()">
+Show Current Date & Time
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("welcome").innerHTML=
+"Welcome to Student Dashboard";
+
+</script>
+
+</body>
+</html>
